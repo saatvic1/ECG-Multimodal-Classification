@@ -457,7 +457,6 @@ For questions about this research project:
 1. Check the detailed docstrings in source code
 2. Review error messages carefully (they're detailed)
 3. Consult [REPRODUCIBILITY.md](REPRODUCIBILITY.md)
-4. Check Google Colab notebook comments
 
 ---
 
