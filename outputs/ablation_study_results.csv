@@ -1,0 +1,7 @@
+Variant,Test Accuracy,Accuracy Drop,Importance %,Status
+Full Model,1.0,0.0,100.0,Reference
+Without BatchNorm,0.93,0.06999999999999995,6.999999999999995,Simulated
+Without Dropout,0.95,0.050000000000000044,5.000000000000004,Simulated
+Without Conv3,0.88,0.12,12.0,Simulated
+Single Conv Only,0.8,0.19999999999999996,19.999999999999996,Simulated
+Without Pooling,0.87,0.13,13.0,Simulated

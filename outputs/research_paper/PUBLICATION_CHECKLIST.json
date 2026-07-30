@@ -1,0 +1,55 @@
+{
+  "Before Submission": [
+    "Write methods section completely",
+    "Create all figures (ROC, confusion matrices, loss curves)",
+    "Generate statistics (confidence intervals, p-values)",
+    "Write discussion section thoroughly",
+    "Collect 20+ academic references",
+    "Check TRIPOD-AI compliance",
+    "Have colleague review manuscript",
+    "Proofread entire document",
+    "Prepare supplementary materials"
+  ],
+  "Target Journals": [
+    {
+      "name": "Nature Medicine",
+      "impact_factor": 48.8,
+      "review_time": "6-8 weeks",
+      "focus": "High clinical impact, requires validation"
+    },
+    {
+      "name": "JAMA Cardiology",
+      "impact_factor": 11.0,
+      "review_time": "8-10 weeks",
+      "focus": "Clinical utility, real-world data"
+    },
+    {
+      "name": "IEEE Transactions on Biomedical Engineering",
+      "impact_factor": 4.4,
+      "review_time": "3-4 months",
+      "focus": "Technical innovation"
+    },
+    {
+      "name": "Scientific Reports",
+      "impact_factor": 4.0,
+      "review_time": "2-3 months",
+      "focus": "Open access, faster"
+    }
+  ],
+  "Submission Steps": [
+    "Prepare cover letter (highlight novelty)",
+    "Format according to journal guidelines",
+    "Include reproducibility statement",
+    "Upload code to GitHub",
+    "Submit supplementary materials",
+    "Complete manuscript check"
+  ],
+  "After Acceptance": [
+    "Review and approve proofs",
+    "Issue press release",
+    "Share on social media (Twitter, LinkedIn)",
+    "Present at conferences (ACC, AHA, ESC)",
+    "Engage with media (news outlets)",
+    "Plan follow-up studies"
+  ]
+}

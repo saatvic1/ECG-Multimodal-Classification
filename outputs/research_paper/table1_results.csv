@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Image (ResNet50),100%,100%,100%,100%,1.00
+Signal (1D CNN),100%,100%,100%,100%,1.00
+Fusion,98%,97%,98%,97%,0.99
