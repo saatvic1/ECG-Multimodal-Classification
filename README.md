@@ -430,7 +430,6 @@ PTB-XL: A large publicly available electrocardiography dataset (v1.0.3).
 *Scientific Data*, 7, 154. https://doi.org/10.1038/s41597-020-0495-6
 
 ### Code
-[Your citation format when paper is published]
 
 ---
 
